@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PNE Marketing Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --theme-color: #D12026;
+      --font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    body {
+      font-family: var(--font-family);
+    }
+    .markdown-section h1 {
+      color: #D12026;
+    }
+    .markdown-section h2 {
+      color: #D12026;
+    }
+    .sidebar li.active > a {
+      color: #D12026 !important;
+      border-right: 2px solid #D12026;
+    }
+    .sidebar .app-name {
+      color: #D12026;
+      font-weight: 700;
+    }
+    /* docsify-tabs customization */
+    :root {
+      --docsifytabs-border-color: #E3E3E4;
+      --docsifytabs-tab-highlight-color: #D12026;
+      --docsifytabs-tab-background: #F1F1F1;
+      --docsifytabs-tab-background-hover: #FAFAFA;
+    }
+    .docsify-tabs--classic .docsify-tabs__tab {
+      font-family: var(--font-family);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .docsify-tabs--classic .docsify-tabs__tab--active {
+      color: #D12026;
+      border-bottom-color: #D12026;
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    window.$docsify = {
+      name: 'PNE Marketing Hub',
+      repo: '',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      auto2top: true,
+      search: {
+        placeholder: 'Tìm kiếm...',
+        noData: 'Không tìm thấy kết quả.',
+        depth: 3
+      },
+      copyCode: {
+        buttonText: 'Sao chép',
+        errorText: 'Lỗi',
+        successText: 'Đã sao chép!'
+      },
+      tabs: {
+        persist: true,
+        sync: true,
+        theme: 'classic',
+        tabComments: true,
+        tabHeadings: true
+      },
+      themeColor: '#D12026'
+    };
+  </script>
+  <!-- Docsify Core -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+  <!-- Docsify Tabs Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify-tabs@1"></script>
+  <!-- Docsify Search Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+  <!-- Docsify Copy Code Plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2"></script>
+</body>
+</html>
